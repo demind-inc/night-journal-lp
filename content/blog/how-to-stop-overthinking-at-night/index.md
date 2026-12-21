@@ -54,7 +54,7 @@ For nights when you are too tired to write, meow note's voice journaling lets yo
 
 ## 3. Try a 30-minute wind-down sequence
 
-Consistency matters more than any single technique. A short, repeatable sequence tells your nervous system that sleep is coming:
+Consistency matters more than any single technique. A short, repeatable sequence tells your nervous system that sleep is coming (our [wind down routine](/blog/wind-down-routine) guide has a full evening version):
 
 - **30 minutes before bed:** dim the lights, put the phone face-down
 - **20 minutes before:** brain dump or short voice memo
