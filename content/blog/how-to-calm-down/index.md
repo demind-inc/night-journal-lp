@@ -122,7 +122,7 @@ Cyclic sighing is the fastest physiological option: a double inhale through the 
 
 ### How do I calm down when nothing seems to work?
 
-If breathing techniques and grounding are not helping, it usually means the activation level is high enough that the body needs a state change first. Try moving: a brisk walk, cold water on your face, or simply changing rooms. Once the physical momentum shifts, the quieter techniques become easier to access.
+If breathing techniques and grounding are not helping, it usually means the activation level is high enough that the body needs a state change first. Try moving: a brisk walk, cold water on your face, or simply changing rooms. Once the physical momentum shifts, the quieter techniques become easier to access. If this keeps happening, look at the daily side too: our guide to [coping strategies for anxiety](/blog/coping-strategies-for-anxiety) covers habits that lower anxiety over time.
 
 ### How do I calm down enough to fall asleep?
 
