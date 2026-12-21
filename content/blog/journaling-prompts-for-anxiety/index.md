@@ -132,7 +132,7 @@ If anxiety is affecting your sleep most nights, if it's showing up as physical s
 
 ### Do journaling prompts for anxiety actually help?
 
-Research on journaling as a mental health tool is promising but modest. A [systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8935176/) of 20 randomized controlled trials found that journaling produced a statistically significant 9% average reduction in anxiety symptoms, with small to moderate effect sizes. The authors note journaling works best as a support alongside other care, not a standalone treatment. Many people find that even a few minutes of writing before bed is enough to break the mental loop.
+Research on journaling as a mental health tool is promising but modest. A [systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8935176/) of 20 randomized controlled trials found that journaling produced a statistically significant 9% average reduction in anxiety symptoms, with small to moderate effect sizes. The authors note journaling works best as a support alongside other care, not a standalone treatment. For prompts beyond anxiety, like low days and self-criticism, see our [journal prompts for mental health](/blog/journal-prompts-for-mental-health). Many people find that even a few minutes of writing before bed is enough to break the mental loop.
 
 ### What's the best time to use anxiety journaling prompts?
 
