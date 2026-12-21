@@ -132,4 +132,4 @@ No. A panic attack is an acute surge of physical symptoms (racing heart, shortne
 If journaling means going in circles through the same distressing thoughts without any resolution or grounding, it can. What tends to help is expressive writing (getting the thoughts out rather than analyzing them) or gratitude writing. Avoid open-ended "what's wrong with me" journaling right before sleep. Try [gratitude journal prompts](/blog/gratitude-journal-prompts) as an alternative.
 
 ### How is an emotional spiral different from rumination?
-Rumination specifically means replaying past events repeatedly. An emotional spiral is broader: it includes future-focused worry, self-criticism, and anxiety chains, not just past-replay. Rumination is one type of spiral, but not all spirals are rumination.
+Rumination specifically means replaying past events repeatedly. An emotional spiral is broader: it includes future-focused worry, self-criticism, and anxiety chains, not just past-replay. Rumination is one type of spiral, but not all spirals are rumination. If yours is mostly replay, see [how to stop ruminating](/blog/how-to-stop-ruminating).

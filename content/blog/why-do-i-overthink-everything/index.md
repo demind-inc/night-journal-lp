@@ -16,7 +16,7 @@ If you find yourself asking "why do I overthink everything," you're not alone, a
 
 The clinical term for habitual overthinking is rumination, sometimes called repetitive negative thinking. It's a specific mental pattern: looping over the same worries, replays, or "what if" scenarios in a way that generates more distress rather than more clarity.
 
-The distinction that matters is between useful reflection and rumination. Useful reflection reaches a conclusion and lets you move on. Rumination goes in circles. You might replay a conversation a dozen times and still feel no better about it, which is the signal that you've crossed from thinking into overthinking.
+The distinction that matters is between useful reflection and rumination (we cover the second in detail in [how to stop ruminating](/blog/how-to-stop-ruminating)). Useful reflection reaches a conclusion and lets you move on. Rumination goes in circles. You might replay a conversation a dozen times and still feel no better about it, which is the signal that you've crossed from thinking into overthinking.
 
 ## Why your brain does it
 
