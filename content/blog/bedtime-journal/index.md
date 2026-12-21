@@ -70,7 +70,7 @@ A few simple prompts that work without much effort:
 - One thing you're looking forward to, even something small
 - What you're hoping to feel like in the morning
 
-For more structured options, [bedtime journal prompts](/blog/bedtime-journal-prompts) has 35 grouped by theme, from mood check-ins to gratitude to letting go of the day. You can rotate through them or pick the same two every night.
+For more structured options, [bedtime journal prompts](/blog/bedtime-journal-prompts) has 35 grouped by theme, from mood check-ins to gratitude to letting go of the day. You can rotate through them or pick the same two every night. If you'd rather see finished entries than questions, these [journal entry examples](/blog/journal-entry-examples) show eight short ones you can copy.
 
 ## How to build the habit
 

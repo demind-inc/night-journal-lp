@@ -68,7 +68,7 @@ Structure is training wheels. After a week of starting with a prompt, the habit 
 
 Some nights you are genuinely too tired. Some nights the day was flat and there is nothing obvious to unpack.
 
-Write one sentence. "I don't know what to write tonight." "Today felt grey." "I'm just tired." One sentence keeps the habit alive. You can build on it tomorrow or leave it there. Both are fine.
+Write one sentence. "I don't know what to write tonight." "Today felt grey." "I'm just tired." One sentence keeps the habit alive. You can build on it tomorrow or leave it there. Both are fine. (For a slightly longer version, borrow one of these [journal entry examples](/blog/journal-entry-examples), like the three-line entry.)
 
 The trap is skipping a night because you can't think of anything worth writing. Worth writing is not the goal. Showing up is.
 
