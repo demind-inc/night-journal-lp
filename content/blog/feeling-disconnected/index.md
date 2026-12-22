@@ -49,7 +49,7 @@ Ordinary tiredness is different from the kind of disconnection that accumulates 
 - You catch yourself observing your own life rather than living it
 - Nothing sounds appealing, but it's not sadness exactly, more like a steady, low static
 
-None of these are diagnoses. They're useful to notice, because noticing something is the first move toward it shifting.
+None of these are diagnoses. (If it feels less like distance and more like having nothing left to give, our guide to being [emotionally drained](/blog/emotionally-drained) may fit better.) They're useful to notice, because noticing something is the first move toward it shifting.
 
 ## What helps tonight
 

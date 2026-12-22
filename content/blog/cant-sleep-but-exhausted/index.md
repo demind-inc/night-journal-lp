@@ -32,7 +32,7 @@ Three things often feed it at once.
 
 **Conditioned hyperarousal** builds over time. When you've spent many nights lying awake in bed, your nervous system starts to associate the bedroom itself with wakefulness. Getting into bed can start triggering alertness instead of drowsiness.
 
-[Stress is one of the main drivers of this cycle](https://www.sleepfoundation.org/insomnia/what-causes-insomnia): it produces a physical response that contributes to hyperarousal, and then the inability to sleep becomes its own stressor, making the next night harder too.
+[Stress is one of the main drivers of this cycle](https://www.sleepfoundation.org/insomnia/what-causes-insomnia): it produces a physical response that contributes to hyperarousal, and then the inability to sleep becomes its own stressor, making the next night harder too. If the tiredness is more emotional than physical, our guide to feeling [emotionally drained](/blog/emotionally-drained) looks at where it comes from.
 
 ## What makes it worse
 
