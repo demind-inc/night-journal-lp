@@ -26,7 +26,7 @@ A dream journal is any record of what you remember from your dreams: the scenes,
 
 Sleep psychologist Alaina Tiani, PhD, put it well in a [Cleveland Clinic piece on dream journals](https://health.clevelandclinic.org/dream-journal): a journal could be sketches, or "an audio recording of you talking through what you remember from the dream experience." Her test for the right format is simple: the one you'll actually keep using, and can easily look back through.
 
-What it isn't is a decoder ring. The same article is blunt that dream journaling "isn't meant to give you an exact answer as to why you dream what you dream." There's no reliable dictionary where a train means a missed opportunity. You're the only one who can say what your hallway meant, and sometimes it meant nothing at all.
+What it isn't is a decoder ring. The same article is blunt that dream journaling "isn't meant to give you an exact answer as to why you dream what you dream." There's no reliable dictionary where a train means a missed opportunity. You're the only one who can say what your hallway meant, and sometimes it meant nothing at all. (If you're curious what scientists think dreams are for, see [why do we dream](/blog/why-do-we-dream).)
 
 That's freeing, actually. You don't have to get anything right.
 

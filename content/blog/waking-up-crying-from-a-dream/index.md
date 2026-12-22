@@ -24,7 +24,7 @@ REM sleep is where most vivid, narrative dreaming happens. It is also where the 
 
 During REM, the amygdala (the region responsible for processing emotion) becomes significantly more active than during waking hours. At the same time, the prefrontal cortex, which normally helps regulate and dampen emotional responses, goes quiet. A 2019 paper in *Frontiers in Psychology* found that this elevated amygdala activity "may explain the emotional intensity of dreams reported upon REM sleep awakenings" ([Scarpelli et al., 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6428732/)).
 
-The same research describes dreaming as serving a regulatory purpose: "dreams can defuse emotional traumatic memories" and help the brain simulate difficult experiences as "a sort of problem-solving based on emotional coping strategies." So when a dream produces tears, that is often the system working the way it is designed to.
+The same research describes dreaming as serving a regulatory purpose: "dreams can defuse emotional traumatic memories" and help the brain simulate difficult experiences as "a sort of problem-solving based on emotional coping strategies." So when a dream produces tears, that is often the system working the way it is designed to. (For the bigger picture on the main theories, see [why do we dream](/blog/why-do-we-dream).)
 
 The emotions in those dreams are not fictional. They are processed with the same neural machinery as real emotional experiences. The tears are real, even if the story was not.
 
