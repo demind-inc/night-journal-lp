@@ -157,7 +157,7 @@ As long as it needs to be, and at bedtime usually shorter than you think. Two to
 
 ### What should I write in my journal at night?
 
-Something that helps you put the day down: what happened, what's still on your mind with a plan for it, and how you feel. A specific to-do list for tomorrow is one of the better-studied options for falling asleep.
+Something that helps you put the day down: what happened, what's still on your mind with a plan for it, and how you feel. A specific to-do list for tomorrow is one of the better-studied options for falling asleep. For more starting points, see our list of [what to write in a journal](/blog/what-to-write-in-a-journal).
 
 ### Can journal entry examples be copied word for word?
 
