@@ -101,6 +101,7 @@ A rough guide:
 - Head full of tasks and loose ends → brain dump.
 - One thing that hurt and won't let go → a short journal entry about that one thing (our [bedtime journal](/blog/bedtime-journal) guide has a simple format).
 - Both → brain dump first, then a few lines about the one thing that's left.
+- A tangle you can't even list yet → a few minutes of [stream of consciousness journaling](/blog/stream-of-consciousness-journaling), then a landing line.
 
 ## Too tired to write? Say it out loud
 
