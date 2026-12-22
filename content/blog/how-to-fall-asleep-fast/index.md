@@ -48,7 +48,7 @@ If writing feels like one chore too many, saying it out loud works too. [meow no
 
 ![Card: a two-minute body and breath reset. Lie on your back, soften forehead, jaw, tongue and shoulders, let your arms get heavy, breathe out a little longer than in, picture one calm place, go back to it when your mind wanders](body-breath-reset.jpg "The same pieces as the military method, without the two-minute deadline.")
 
-You might have seen the "military sleep method" promising sleep in two minutes. Its pieces are sound: relax each part of your body from your forehead down to your toes, slow your breathing, and picture a calm scene. But Cleveland Clinic notes that no studies have been done on the method itself, and the two-minute promise is where it can go wrong.
+You might have seen the "[military sleep method](/blog/military-sleep-method)" promising sleep in two minutes. Its pieces are sound: relax each part of your body from your forehead down to your toes, slow your breathing, and picture a calm scene. But Cleveland Clinic notes that no studies have been done on the method itself, and the two-minute promise is where it can go wrong.
 
 Take the useful part and drop the deadline. Relaxation training on its own is one of the approaches the American Academy of Sleep Medicine's [practice parameters](https://pubmed.ncbi.nlm.nih.gov/17162987/) rate as effective for chronic insomnia. Lie on your back. Notice your forehead, jaw and tongue, and let them go slack. Drop your shoulders away from your ears. Let your arms and legs get heavy. Don't check whether it's working.
 
