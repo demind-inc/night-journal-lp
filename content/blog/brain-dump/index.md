@@ -24,7 +24,7 @@ Here's what a brain dump is, why it helps, a ten-minute bedtime version, and how
 
 A brain dump is exactly what it sounds like. You set a short timer, usually five or ten minutes, and write down everything that's taking up space in your mind: tasks, worries, ideas, reminders, things you're annoyed about, things you're looking forward to. No order. No full sentences required.
 
-[Psych Central](https://psychcentral.com/health/using-brain-dumping-to-manage-anxiety-and-over-thinking) describes it as similar to journaling, "with the key difference being that it's time-limited." That's a useful way to see it. Journaling usually goes deep on one thing. A brain dump goes wide and shallow, on purpose, so nothing gets left inside.
+[Psych Central](https://psychcentral.com/health/using-brain-dumping-to-manage-anxiety-and-over-thinking) describes it as similar to journaling, "with the key difference being that it's time-limited." That's a useful way to see it. Journaling usually goes deep on one thing. A brain dump goes wide and shallow, on purpose, so nothing gets left inside. It's also the first step when you're [feeling overwhelmed](/blog/feeling-overwhelmed) and can't tell which thing is the problem.
 
 It's worth being honest about one thing up front: there isn't a clinical definition of a brain dump, and the same article notes that the evidence for brain dumping specifically is limited. What there is, is good research on the things a brain dump is made of: writing down unfinished tasks, making plans for them, and putting worries into words. That's what the rest of this guide leans on.
 

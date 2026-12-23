@@ -67,7 +67,7 @@ This is especially useful if you have been sitting still for a long time with th
 
 ## Technique 5: Name what you are feeling
 
-When you are overwhelmed, putting the feeling into words can make it less intense. Not talking it through, just naming it precisely.
+When you are [overwhelmed](/blog/feeling-overwhelmed), putting the feeling into words can make it less intense. Not talking it through, just naming it precisely.
 
 Not "I feel bad" but "I feel embarrassed, because something I said landed wrong."
 

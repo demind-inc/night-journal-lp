@@ -54,7 +54,7 @@ According to Optum, the usual sources are:
 - **Family and caregiving.** Looking after a child, a parent or a partner who's unwell takes huge amounts of time and energy, and it often goes unnoticed.
 - **Relationships.** Ongoing conflict, a breakup, or a friendship that only goes one way.
 
-Sometimes it's not one source but all of them at once, at a level that's individually manageable and collectively too much. Cleveland Clinic also points to a modern one: being expected to be reachable almost all the time, so you never fully clock off.
+Sometimes it's not one source but all of them at once, at a level that's individually manageable and collectively too much. (If that pile is the main thing keeping you up, our guide to [feeling overwhelmed](/blog/feeling-overwhelmed) shows how to sort it in ten minutes.) Cleveland Clinic also points to a modern one: being expected to be reachable almost all the time, so you never fully clock off.
 
 ## Emotionally drained vs. burnout vs. depression
 
