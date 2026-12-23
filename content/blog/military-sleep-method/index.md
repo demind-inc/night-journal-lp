@@ -96,7 +96,7 @@ The pressure itself is the problem. Tiani describes people trying so many sleep 
 
 A few changes make the method gentler and more likely to help.
 
-**Practice it when the stakes are low.** The [Sleep Foundation](https://www.sleepfoundation.org/sleep-hygiene/relaxation-exercises-to-help-fall-asleep) notes that relaxation exercises take practice, and repeated use usually works better than trying once. Run through the steps on the couch in the afternoon, or for five minutes after lunch, so your body learns the feeling before you need it at 1am.
+**Practice it when the stakes are low.** The [Sleep Foundation](https://www.sleepfoundation.org/sleep-hygiene/relaxation-exercises-to-help-fall-asleep) notes that relaxation exercises take practice, and repeated use usually works better than trying once. Run through the steps on the couch in the afternoon, or for five minutes after lunch, so your body learns the feeling before you need it at 1am. If the method never quite clicks, try one of the other [relaxation techniques for sleep](/blog/relaxation-techniques-for-sleep), like a body scan or autogenic phrases.
 
 **Only start when you're sleepy.** Tiani's advice is to climb into bed only when you're "truly sleepy," that heavy-eyed feeling, not just tired. The method works with sleepiness. It can't create it from nothing.
 

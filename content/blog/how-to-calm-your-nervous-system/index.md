@@ -51,7 +51,7 @@ A simple version to do in bed:
 2. Move up through calves, thighs, belly, hands, arms, shoulders, and face.
 3. After releasing each group, breathe out slowly.
 
-The full sequence takes about 10 minutes. A lot of people find themselves drifting before they finish.
+The full sequence takes about 10 minutes. A lot of people find themselves drifting before they finish. If PMR isn't your thing, our guide to [relaxation techniques for sleep](/blog/relaxation-techniques-for-sleep) has five other scripts and a table for picking one.
 
 ## Write the day out before you lie down
 

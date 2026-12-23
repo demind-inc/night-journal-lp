@@ -52,7 +52,7 @@ You might have seen the "[military sleep method](/blog/military-sleep-method)" p
 
 Take the useful part and drop the deadline. Relaxation training on its own is one of the approaches the American Academy of Sleep Medicine's [practice parameters](https://pubmed.ncbi.nlm.nih.gov/17162987/) rate as effective for chronic insomnia. Lie on your back. Notice your forehead, jaw and tongue, and let them go slack. Drop your shoulders away from your ears. Let your arms and legs get heavy. Don't check whether it's working.
 
-If your body feels wired rather than just tense, our guide on [how to calm your nervous system](/blog/how-to-calm-your-nervous-system) has more ways to settle it.
+If your body feels wired rather than just tense, our guide on [how to calm your nervous system](/blog/how-to-calm-your-nervous-system) has more ways to settle it. For full step-by-step scripts (muscle relaxation, a body scan, autogenic phrases and more), see our library of [relaxation techniques for sleep](/blog/relaxation-techniques-for-sleep).
 
 ## 4. Slow your breathing, especially the exhale
 
