@@ -114,7 +114,7 @@ If writing itself is the obstacle, try saying it out loud instead. [meow note](h
 
 ## Ideas for a journal that's more than a diary
 
-A journal doesn't have to be about feelings at all. Some people find the habit sticks better when the journal has a job.
+A journal doesn't have to be about feelings at all (if you're unsure where the line sits, here's [journal vs diary](/blog/journal-vs-diary) in plain terms). Some people find the habit sticks better when the journal has a job.
 
 | If you want to... | Write... |
 |---|---|

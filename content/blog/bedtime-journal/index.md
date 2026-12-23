@@ -24,7 +24,7 @@ Here's what actually works, what the research says, and how to start tonight.
 
 A bedtime journal is a brief, intentional writing practice done in the 30 to 60 minutes before you sleep. Most people do it sitting somewhere quiet before they get into bed, though the specifics are flexible.
 
-What makes it different from keeping a regular diary is the purpose. The point is not documentation. It's decompression: getting the noise out of your head so you can stop turning it over in the dark.
+What makes it different from keeping a [regular diary](/blog/journal-vs-diary) is the purpose. The point is not documentation. It's decompression: getting the noise out of your head so you can stop turning it over in the dark.
 
 The format varies. Some people write a daily log. Others list what they're grateful for, write out tomorrow's tasks, or simply put words to whatever is sitting heavy. What they have in common is the act of externalizing mental material, moving it from inside your head to outside it.
 

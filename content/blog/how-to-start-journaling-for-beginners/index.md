@@ -78,7 +78,7 @@ Journaling at night creates a natural stopping point for the day. For people who
 
 [Journaling for sleep](/blog/journaling-for-sleep) goes into the research in more depth, but the relevant finding here is the [Scullin et al. (2018) study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/): healthy young adults who wrote a specific to-do list for five minutes before bed fell asleep about nine minutes faster than those who wrote about what they'd already done that day. The key was specificity. Vague tasks didn't have the same effect.
 
-This is also what separates a [bedtime journal](/blog/bedtime-journal) from a general diary or a morning pages practice. The goal isn't self-expression for its own sake. The goal is a quieter mind before sleep.
+This is also what separates a [bedtime journal](/blog/bedtime-journal) from a [general diary](/blog/journal-vs-diary) or a morning pages practice. The goal isn't self-expression for its own sake. The goal is a quieter mind before sleep.
 
 ## Building the habit
 
