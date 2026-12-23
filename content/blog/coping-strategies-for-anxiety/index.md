@@ -24,7 +24,7 @@ A note first: everything here is for everyday anxiety. If anxiety is constant, i
 
 Feeling anxious is part of being a person. The [National Institute of Mental Health](https://www.nimh.nih.gov/health/topics/anxiety-disorders) puts it simply: "Feeling anxious is a normal part of life." Many people worry about health, money, work or family.
 
-Anxiety disorders are different. For people with them, NIMH explains, anxiety doesn't go away, shows up in many situations and can get worse over time. The strategies below can help with both, but if the second description sounds like you, please don't rely on self-help alone.
+Anxiety disorders are different. For people with them, NIMH explains, anxiety doesn't go away, shows up in many situations and can get worse over time. The strategies below can help with both, but if the second description sounds like you, please don't rely on self-help alone. And if your anxiety hides behind getting everything done, our guide to [high functioning anxiety](/blog/high-functioning-anxiety) is about exactly that.
 
 ![Card: three layers of coping. 1 minute, in the moment: a long, slow exhale; name five things you can see. 10 minutes, every day: a walk, a worry window, a short bedtime entry. Weeks, over time: sleep, less caffeine, small steps toward what you avoid](three-layers.jpg "You need something from each layer, not just the quick fixes.")
 

@@ -42,7 +42,7 @@ For a deeper look at the nighttime-specific version of this, [how to stop overth
 
 Before getting to what helps, this deserves a direct statement: overthinking is not a moral failing, a sign of weakness, or evidence that you are "too sensitive." It is a pattern your nervous system learned, often for good reasons. The people who struggle most with overthinking tend to be conscientious, perceptive, and highly attuned to the people around them. Those are not flaws.
 
-The problem is when the pattern runs without any off switch. That's what this post is about.
+The problem is when the pattern runs without any off switch. (If yours comes with perfectionism and a reputation for always having it together, see our post on [high functioning anxiety](/blog/high-functioning-anxiety).) That's what this post is about.
 
 ## 6 things that actually help
 
