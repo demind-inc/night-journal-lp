@@ -69,7 +69,7 @@ These help you sort what's in your head, so it stops feeling like one giant prob
 17. What am I assuming will go wrong? What's another way it could go?
 18. What would "good enough" look like tomorrow?
 
-If your mind is mostly racing ahead to tomorrow, a quick [brain dump](/blog/brain-dump) before these prompts can clear space. And if anxiety is the main feeling, our [journaling prompts for anxiety](/blog/journaling-prompts-for-anxiety) go deeper on worry, control and grounding.
+If your mind is mostly racing ahead to tomorrow, a quick [brain dump](/blog/brain-dump) before these prompts can clear space. And if anxiety is the main feeling, our [journaling prompts for anxiety](/blog/journaling-prompts-for-anxiety) go deeper on worry, control and grounding. For prompts that look at old patterns and the parts of yourself you tend to hide, see our [shadow work journal](/blog/shadow-work-journal) guide.
 
 ## For being kinder to yourself
 

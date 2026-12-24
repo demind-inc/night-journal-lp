@@ -39,7 +39,7 @@ A [2000 study in Psychological Reports](https://pubmed.ncbi.nlm.nih.gov/10778261
 
 When self-reflection is working, a few things tend to follow.
 
-**Patterns become visible.** The person who notices they feel drained every Sunday evening can trace that pattern to something specific, and then make a choice about it. Without reflection, the pattern just continues.
+**Patterns become visible.** The person who notices they feel drained every Sunday evening can trace that pattern to something specific, and then make a choice about it. Without reflection, the pattern just continues. If the patterns you keep finding are strong reactions to other people, a [shadow work journal](/blog/shadow-work-journal) is one structured way to dig into where they come from.
 
 **Decisions become cleaner.** A brief pause to ask "what am I actually afraid of here?" or "what would I regret?" typically produces better decisions than acting on the first feeling. This is especially true at night, when tiredness amplifies reactivity.
 
