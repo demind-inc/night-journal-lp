@@ -16,7 +16,7 @@ This guide covers the signs, the common causes, how being drained differs from b
 
 ## Key takeaways
 
-- Being emotionally drained isn't a medical diagnosis, but it's real. It's usually the result of long stretches of stress without enough time to recover.
+- Being emotionally drained isn't a medical diagnosis, but it's real. It's usually the result of long stretches of stress without enough time to recover. Our guide on [how to relieve stress](/blog/how-to-relieve-stress) covers small ways to recover day to day.
 - It can come from work, caregiving, relationships or all three. Burnout is the work-specific version.
 - Tonight, lower the bar, name what you feel, and put tomorrow on paper. Over weeks, boundaries and real recovery time matter most.
 

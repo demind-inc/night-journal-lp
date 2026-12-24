@@ -26,7 +26,7 @@ Feeling overwhelmed is what happens when what's being asked of you (tasks, decis
 
 The [National Institute of Mental Health's stress fact sheet](https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet) draws a useful line here. It describes stress as "the physical or mental response to an external cause," one that usually goes away once the situation is resolved. Anxiety, by contrast, can stay constant "even if there is no immediate threat."
 
-For a lot of people, overwhelm sits on the stress side of that line: there's a real pile, and the feeling is a response to it. That's good news, because a pile can be sorted.
+For a lot of people, overwhelm sits on the stress side of that line: there's a real pile, and the feeling is a response to it. That's good news, because a pile can be sorted. (For ways to take the edge off the stress itself, see [how to relieve stress](/blog/how-to-relieve-stress).)
 
 If what you feel is closer to running on empty for weeks, our guide to [feeling emotionally drained](/blog/emotionally-drained) fits better. If it's a constant hum of dread with no clear cause, [coping strategies for anxiety](/blog/coping-strategies-for-anxiety) is the better next read.
 
