@@ -37,7 +37,7 @@ Even a few cycles can take the edge off. Five minutes of daily practice showed c
 
 ## Technique 2: 5-4-3-2-1 grounding
 
-When the overwhelm is more mental than physical, this grounds you in the present moment faster than reasoning with yourself does.
+When the overwhelm is more mental than physical, this grounds you in the present moment faster than reasoning with yourself does. (For more options, including an in-bed version, see our guide to [grounding techniques for anxiety](/blog/grounding-techniques-for-anxiety).)
 
 Look around and name:
 
