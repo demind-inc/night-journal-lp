@@ -10,7 +10,7 @@ coverAlt: "A white cat sitting on a bed at night between a small locked diary an
 
 You bought a nice notebook. Now it's 11pm, the pen is in your hand, and a small, silly question has stopped you cold: is this a diary or a journal? Do you write down what happened, or what you think about what happened? And does it even matter?
 
-The short answer to journal vs diary: the words overlap a lot, but they lean in different directions. A diary leans toward a dated record of your days. A journal leans toward reflection, ideas and working things out.
+The short answer to journal vs diary: the words overlap a lot, but they lean in different directions. A diary leans toward a dated record of your days. A journal leans toward reflection, ideas and working things out. (If you want a structure for that, a [reflective journal](/blog/reflective-journal) gives you one.)
 
 This guide covers what each word means, where both came from (they share a root), what the difference looks like on an actual page, and which one helps more when you write right before sleep. There's also a simple format that borrows from both.
 

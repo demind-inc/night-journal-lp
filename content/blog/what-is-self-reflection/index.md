@@ -75,7 +75,7 @@ The most durable self-reflection practice is one attached to something you alrea
 
 Start with one question per session, not a full inventory. The goal is one useful insight, not a complete picture of your inner life. If you miss a day, start the next one. The habit forms over weeks, not sessions.
 
-A [mindfulness journal](/blog/mindfulness-journal) format can also help if a blank page feels too open. Structured prompts solve the "I don't know where to start" problem that stops most people.
+A [mindfulness journal](/blog/mindfulness-journal) format can also help if a blank page feels too open. Structured prompts solve the "I don't know where to start" problem that stops most people. A [reflective journal](/blog/reflective-journal) built on three questions (What? So what? Now what?) works the same way.
 
 ## Frequently asked questions
 
