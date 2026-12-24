@@ -36,7 +36,7 @@ If you rarely remember dreams, you're not doing anything wrong. People differ a 
 
 One leading explanation is called the arousal-retrieval model. As a [related study](https://pubmed.ncbi.nlm.nih.gov/23283685/) describes it, getting a dream into memory seems to depend on brief moments of wakefulness during sleep, and people who recall more dreams report more of those little awakenings.
 
-That has a gentle implication for you. Remembering more dreams isn't really a skill you force. It's mostly about giving yourself a calm moment to catch what's there when you do surface, instead of letting your first waking thought be an inbox.
+That has a gentle implication for you. Remembering more dreams isn't really a skill you force. It's mostly about giving yourself a calm moment to catch what's there when you do surface, instead of letting your first waking thought be an inbox. (For more on catching dreams, including what wipes them out, see [how to remember your dreams](/blog/how-to-remember-your-dreams).)
 
 ## Before bed: the two-minute setup
 

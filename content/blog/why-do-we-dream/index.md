@@ -98,7 +98,7 @@ A dream where you're late and can't find the room might not be about school at a
 
 If you spend two hours a night dreaming, why do you remember almost none of it? Timing is likely part of it. Since dreaming clusters in the hours before morning, the last dream is the one most likely to still be with you when you wake.
 
-In many people's experience, dreams fade fast once you're up and moving, and checking your phone first thing is a quick way to lose one.
+In many people's experience, dreams fade fast once you're up and moving, and checking your phone first thing is a quick way to lose one. Our guide on [how to remember your dreams](/blog/how-to-remember-your-dreams) covers more of what helps and what gets in the way.
 
 ![Card: before it fades, how to remember a dream. Tell yourself at bedtime you'd like to remember. When you wake, keep your eyes closed and stay still. Rewind: what was happening just before you woke? Catch a few words: people, place, feeling. Write or say it before you check your phone. Add the feeling first if the story's gone.](remember-a-dream.jpg "The first minute after waking is when dreams are easiest to catch.")
 
