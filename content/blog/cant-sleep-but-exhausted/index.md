@@ -94,7 +94,7 @@ If you're someone who often lies awake with a busy mind, [how to stop overthinki
 
 If you've been unable to sleep despite exhaustion for three months or more, if it's affecting how you function during the day, if it's accompanied by panic, racing heart, or other physical symptoms, or if you're having thoughts of self-harm, talk to a doctor or mental health professional.
 
-[CBT-I](https://www.sleepfoundation.org/insomnia/treatment/cognitive-behavioral-therapy-insomnia) is the recommended first-line treatment for chronic insomnia and is more effective long-term than sleep medication for most people. A GP can refer you or point you toward options in your area.
+[CBT-I](https://www.sleepfoundation.org/insomnia/treatment/cognitive-behavioral-therapy-insomnia) is the recommended first-line treatment for chronic insomnia and is more effective long-term than sleep medication for most people. A GP can refer you or point you toward options in your area. If the bigger problem is feeling worn out during the day, our guide to [why you're so tired all the time](/blog/why-am-i-so-tired-all-the-time) covers the other common causes.
 
 ## Frequently asked questions
 

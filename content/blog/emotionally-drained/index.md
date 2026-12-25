@@ -26,7 +26,7 @@ It means your emotional reserves are low. You've been giving out more (patience,
 
 Optum psychiatrist Joseph Bravoco puts it well in an [Optum explainer on emotional exhaustion](https://www.optum.com/en/care/learn/emotional-exhaustion.html): emotional exhaustion "is not a medical diagnosis. But it is real." Regular stress comes and goes. Emotional exhaustion, he says, "can feel more like a heavy backpack you can't take off."
 
-That's the difference from ordinary tiredness. A good night's sleep fixes a long day. It doesn't fix weeks of running on empty.
+That's the difference from [ordinary tiredness](/blog/why-am-i-so-tired-all-the-time). A good night's sleep fixes a long day. It doesn't fix weeks of running on empty.
 
 ## Signs you're emotionally drained
 

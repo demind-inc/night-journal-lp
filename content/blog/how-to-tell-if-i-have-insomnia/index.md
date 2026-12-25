@@ -56,7 +56,7 @@ Some insomnia symptoms are obvious. Others get explained away.
 
 **Dreading bedtime.** If you start feeling anxious or restless as the evening arrives, not tired but wary, that is a real signal. The bed has started to feel like a place where wakefulness happens.
 
-**Waking up tired after a full night.** You were in bed eight hours but feel like you barely slept. That unrefreshing, heavy-limbed morning is part of the insomnia picture, not just "not being a morning person."
+**Waking up tired after a full night.** You were in bed eight hours but feel like you barely slept. That unrefreshing, heavy-limbed morning is part of the insomnia picture, not just "not being a morning person." (If you sleep fine at night but still drag all day, see [why you might be tired all the time](/blog/why-am-i-so-tired-all-the-time).)
 
 **Sleep anxiety during the day.** Thinking about tonight's sleep before lunch. Checking the clock to calculate how many hours you have left. Planning your day around your sleep deficit. When sleep becomes the thing you are managing, you are past a rough patch.
 
