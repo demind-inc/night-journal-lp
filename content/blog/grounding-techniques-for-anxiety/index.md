@@ -131,7 +131,7 @@ Over time, those short entries also show you patterns: which nights are hardest,
 
 Grounding is a tool for the moment. It's not a replacement for care. As Cleveland Clinic puts it, "if anxiety is becoming difficult to manage or interfering with your daily life, don't rely on grounding techniques alone." Talk to a doctor or a mental health professional if:
 
-- You're having panic attacks, or worrying about having them.
+- You're having [panic attacks](/blog/panic-attack-vs-anxiety-attack), or worrying about having them.
 - Anxiety is getting in the way of work, relationships or daily life.
 - You often feel detached or unreal, or have flashbacks.
 - You have new or unexplained physical symptoms like chest pain. Get those checked rather than assuming it's anxiety.

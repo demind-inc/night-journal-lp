@@ -95,7 +95,7 @@ The hypnagogic state, the brief transition between waking and sleep, is when you
 
 ### Is this the same as a nocturnal panic attack?
 
-Not necessarily. A rush of anxiety when falling asleep usually keeps you from drifting off in the first place. Nocturnal panic attacks typically jolt you out of sleep with intense fear, rapid heartbeat, sweating and shortness of breath, often without a clear trigger. Both are worth discussing with a doctor if they happen regularly.
+Not necessarily. A rush of anxiety when falling asleep usually keeps you from drifting off in the first place. [Nocturnal panic attacks](/blog/panic-attack-vs-anxiety-attack) typically jolt you out of sleep with intense fear, rapid heartbeat, sweating and shortness of breath, often without a clear trigger. Both are worth discussing with a doctor if they happen regularly.
 
 ### Will journaling before bed make the anxiety worse?
 
