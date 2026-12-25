@@ -125,7 +125,7 @@ Use one or two a night. They work with either model.
 - What patterns keep showing up in my entries?
 - What's something I handle better now than a month ago?
 
-Need more ideas? Our list of [what to write in a journal](/blog/what-to-write-in-a-journal) has 35 more.
+Need more ideas? Our list of [what to write in a journal](/blog/what-to-write-in-a-journal) has 35 more. And if you'd rather get to know yourself than learn from one event, try these [self-discovery journal prompts](/blog/self-discovery-journal).
 
 ## A five-minute reflective journal before bed
 

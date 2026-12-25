@@ -45,7 +45,7 @@ When self-reflection is working, a few things tend to follow.
 
 **Emotional clarity replaces fog.** A lot of what feels like generalized unease is several distinct things at once: a specific worry, tiredness, leftover frustration from a different situation. Naming them separately reduces the weight of each.
 
-**Behavior starts aligning with values.** Values drift quietly and habits calcify without inspection. Regular reflection keeps you connected to what you are actually choosing versus what you are just defaulting to.
+**Behavior starts aligning with values.** Values drift quietly and habits calcify without inspection. Regular reflection keeps you connected to what you are actually choosing versus what you are just defaulting to. A [self-discovery journal](/blog/self-discovery-journal) is one simple way to do that, with prompts grouped around values, energy and the patterns you repeat.
 
 ## How to practice self-reflection
 

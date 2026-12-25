@@ -177,7 +177,7 @@ For most people it's uncomfortable at times but manageable, especially in short 
 
 ### How often should I do shadow work journaling?
 
-There's no research-backed schedule. Once or twice a week for 15 to 20 minutes is plenty for most people, with lighter journaling on other nights. If you find yourself writing about the same painful thing every day with no new insight, take a break.
+There's no research-backed schedule. Once or twice a week for 15 to 20 minutes is plenty for most people, with lighter journaling on other nights (a [self-discovery journal](/blog/self-discovery-journal) is a gentler option). If you find yourself writing about the same painful thing every day with no new insight, take a break.
 
 ### Can I do a shadow work journal before bed?
 
