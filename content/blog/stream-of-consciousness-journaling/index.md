@@ -65,7 +65,7 @@ If you want more examples of what different kinds of entries look like, our [jou
 
 ## Why it helps (and what the research actually says)
 
-There's no research on "stream of consciousness journaling" under that name. But it overlaps with a well-studied practice called expressive writing, where people write freely about their thoughts and feelings for a short time.
+There's no research on "stream of consciousness journaling" under that name. But it overlaps with a well-studied practice called [expressive writing](/blog/journaling-for-emotional-release), where people write freely about their thoughts and feelings for a short time.
 
 The evidence is real but modest. A [2006 meta-analysis of 146 randomized studies](https://pubmed.ncbi.nlm.nih.gov/17073523/) found that this kind of writing about personal thoughts and feelings had a positive, significant, but small average effect. So it's a helpful habit, not a cure-all.
 

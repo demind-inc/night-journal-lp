@@ -40,7 +40,7 @@ Say it out loud in an empty room, or write it. Either works. The specificity is 
 
 ## Write it out at bedtime
 
-This is not the same as venting to a friend, which tends to sharpen the story rather than dissolve it. The goal is to externalize the feeling so it stops cycling in your head.
+This is not the same as venting to a friend, which tends to sharpen the story rather than dissolve it. The goal is to externalize the feeling so it stops cycling in your head. (For the longer, research-based version, see [journaling for emotional release](/blog/journaling-for-emotional-release).)
 
 Sit with a notebook for five minutes. Write:
 

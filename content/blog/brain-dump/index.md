@@ -92,7 +92,7 @@ They overlap, and you can do both. But they're good at different things.
 
 A brain dump is for **volume**: lots of small things crowding in. It's fast, messy and practical, and it ends with a plan.
 
-Journaling is for **depth**: one feeling or event you want to understand. Research on expressive writing suggests that going deep has its own benefits. In one [semester-long study](https://pubmed.ncbi.nlm.nih.gov/11561925/), students who wrote about a negative personal experience showed bigger working memory gains and fewer intrusive thoughts than students who wrote about a positive experience or a trivial topic.
+Journaling is for **depth**: one feeling or event you want to understand. Research on [expressive writing](/blog/journaling-for-emotional-release) suggests that going deep has its own benefits. In one [semester-long study](https://pubmed.ncbi.nlm.nih.gov/11561925/), students who wrote about a negative personal experience showed bigger working memory gains and fewer intrusive thoughts than students who wrote about a positive experience or a trivial topic.
 
 There's a caution, though. Psych Central points to research where journaling that focused only on negative feelings went along with worse mental health symptoms. So whichever you choose, try not to let it turn into an hour of going over everything that's wrong. Dump it, sort it, close it.
 
