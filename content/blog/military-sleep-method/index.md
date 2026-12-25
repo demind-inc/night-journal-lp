@@ -114,7 +114,7 @@ Some nights it won't take, and that's okay. Don't restart from the top with more
 
 If you've been lying there a while and frustration is building, get up. The Sleep Foundation suggests that if you can't fall asleep after about 15 minutes of in-bed relaxation, you move to a relaxing activity somewhere else, so your bed doesn't start to feel like the place where you struggle. Stimulus control, the approach behind this, is one of the therapies the AASM rates as effective for chronic insomnia. Our post on [lying in bed for hours unable to sleep](/blog/laying-in-bed-for-hours-cant-sleep) walks through what to do once you're up.
 
-If your body feels wired rather than just tense, the method may need a warm-up. [How to calm your nervous system](/blog/how-to-calm-your-nervous-system) has a few ways to bring the alarm down first.
+If your body feels wired rather than just tense, the method may need a warm-up. [How to calm your nervous system](/blog/how-to-calm-your-nervous-system) has a few ways to bring the alarm down first. And if releasing alone doesn't reach the tension, a [progressive relaxation script](/blog/progressive-relaxation-script) has you squeeze each area first so the letting go is easier to feel.
 
 ## When to talk to someone
 

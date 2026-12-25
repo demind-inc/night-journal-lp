@@ -56,7 +56,7 @@ There's a good amount of research behind it. A [2026 meta-analysis in the Journa
 3. Stay loose for 10 to 20 seconds. Notice the difference.
 4. Move up: legs and thighs, hips and buttocks, stomach and back, hands and forearms, upper arms and shoulders, neck, then mouth and jaw, then eyes and forehead.
 
-Nine groups. One round takes four or five minutes. If you're still wound up, do a second round more lightly, tensing at half strength.
+Nine groups. One round takes four or five minutes. If you're still wound up, do a second round more lightly, tensing at half strength. If you'd rather close your eyes and listen, there's a word-for-word [progressive relaxation script](/blog/progressive-relaxation-script) you can read aloud or record.
 
 ![A white cat stretched out long and loose on a patchwork quilt under a warm lamp, a peach moon in the window](tense-and-release.jpg "Tense for a few seconds, then let it all go.")
 
