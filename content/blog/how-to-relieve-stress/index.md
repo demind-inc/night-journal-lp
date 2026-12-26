@@ -62,7 +62,7 @@ A lot of stress isn't the day itself. It's the day refusing to end. These steps 
 
 **Close the workday on paper.** Before you shut the laptop, write down where you left off and the first three things you'll do tomorrow. It sounds small, but it tells your brain the loose ends are captured. In a [2018 sleep lab study](https://pubmed.ncbi.nlm.nih.gov/29058942/), people who wrote a specific to-do list for five minutes at bedtime fell asleep faster than people who wrote about what they'd already done. The more specific the list, the faster they fell asleep.
 
-**Mark the switch.** Change clothes, wash your face, put your work bag out of sight. A physical ritual gives your body a signal that work is over, especially if you work from home.
+**Mark the switch.** Change clothes, wash your face, put your work bag out of sight. A physical ritual gives your body a signal that work is over, especially if you work from home. (For the workday itself, see [how to manage stress in the workplace](/blog/how-to-manage-stress-in-the-workplace).)
 
 **Do one thing that's just for you.** Cook something slowly, read, take a bath, play music. The CDC suggests making "time to unwind" with activities you enjoy. It doesn't need to be productive.
 

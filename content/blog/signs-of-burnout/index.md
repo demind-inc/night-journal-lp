@@ -119,7 +119,7 @@ Real recovery means changing the pattern that caused it, at least a little.
 
 **Find something that isn't work.** A hobby, a friend, a walk, anything that reminds you you're more than your output. Cleveland Clinic calls this finding fulfillment elsewhere.
 
-**Ask for help.** Delegate where you can, or talk to your manager about load. If your workplace has an employee assistance program, that's what it's for. Our guide on [how to relieve stress](/blog/how-to-relieve-stress) has more small, practical ideas, and if everything feels like too much at once, [feeling overwhelmed](/blog/feeling-overwhelmed) shows how to sort the pile.
+**Ask for help.** Delegate where you can, or talk to your manager about load (our guide on [how to manage stress in the workplace](/blog/how-to-manage-stress-in-the-workplace) has a script for that conversation). If your workplace has an employee assistance program, that's what it's for. Our guide on [how to relieve stress](/blog/how-to-relieve-stress) has more small, practical ideas, and if everything feels like too much at once, [feeling overwhelmed](/blog/feeling-overwhelmed) shows how to sort the pile.
 
 ## When to talk to someone
 
