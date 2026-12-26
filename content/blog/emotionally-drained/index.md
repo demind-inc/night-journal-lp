@@ -67,7 +67,7 @@ These overlap, and they can show up together. But they're not the same thing, an
 | A break helps? | Usually, at least a bit | Often, once away from work | Less likely to |
 | Official status | Not a diagnosis | In the WHO's ICD-11, not a medical condition | A diagnosable condition |
 
-The [World Health Organization](https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases) defines burnout as resulting from chronic workplace stress that hasn't been successfully managed, with three parts: exhaustion, mental distance or cynicism about your job, and feeling less effective at work. It says the term should be used for work only.
+The [World Health Organization](https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases) defines burnout as resulting from chronic workplace stress that hasn't been successfully managed, with three parts: exhaustion, mental distance or cynicism about your job, and feeling less effective at work. It says the term should be used for work only. Our guide to the [signs of burnout](/blog/signs-of-burnout) goes through each part, including how it shows up at night.
 
 Borland at Cleveland Clinic offers a simple test: imagine going on a nice vacation. With burnout, once you're away from the source, you can usually relax and enjoy it. With depression, "your depressive symptoms accompany you on your trip."
 

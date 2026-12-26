@@ -78,7 +78,7 @@ The [NHS](https://www.nhs.uk/symptoms/tiredness-and-fatigue/) suggests sticking 
 
 ## 7. Not moving enough (yes, really)
 
-When you're tired, exercise sounds like the last thing you have energy for. But being inactive is itself a common contributor: the [Cleveland Clinic](https://my.clevelandclinic.org/health/symptoms/21206-fatigue) lists a sedentary lifestyle alongside poor diet, stress and burnout as lifestyle causes of fatigue.
+When you're tired, exercise sounds like the last thing you have energy for. But being inactive is itself a common contributor: the [Cleveland Clinic](https://my.clevelandclinic.org/health/symptoms/21206-fatigue) lists a sedentary lifestyle alongside poor diet, stress and burnout as lifestyle causes of fatigue. (If work is wearing you down, check the [signs of burnout](/blog/signs-of-burnout).)
 
 The good news is it doesn't take much. In a small [randomized trial published in Psychotherapy and Psychosomatics](https://pubmed.ncbi.nlm.nih.gov/18277063/), 36 sedentary young adults with persistent fatigue did six weeks of either low or moderate intensity exercise three times a week. Both groups reported more energy, and for fatigue the low-intensity group did better. A gentle 20-minute walk counts.
 
