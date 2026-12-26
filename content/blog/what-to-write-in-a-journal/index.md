@@ -130,7 +130,7 @@ It happens to everyone. A few things help.
 
 **Lower the bar.** One line is an entry. URMC's advice is to set aside a few minutes a day and keep a pen handy so writing is easy whenever you want to. Easy beats impressive.
 
-**Answer a question instead of facing a page.** "What's still on my mind?" is easier to answer than "write about your day." Our [bedtime journal prompts](/blog/bedtime-journal-prompts) are 35 questions built for exactly this.
+**Answer a question instead of facing a page.** "What's still on my mind?" is easier to answer than "write about your day." Our [bedtime journal prompts](/blog/bedtime-journal-prompts) are 35 questions built for exactly this, and a [one question a day journal](/blog/one-question-a-day-journal) takes the idea down to a single line a night.
 
 **Write about the blank.** "I don't know what to write. I feel kind of..." usually turns into an entry by the second sentence.
 

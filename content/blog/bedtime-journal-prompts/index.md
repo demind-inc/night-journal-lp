@@ -94,7 +94,7 @@ The hard part is not the writing. It is starting when you are already tired.
 
 **Set a time, not a mood.** "I'll journal when I feel like it" rarely works at the end of a long day. Pick a specific time, like 10:15 or 10:30, and keep it like an appointment.
 
-**Keep it short.** Two prompts done honestly beats a full group done quickly. The goal is a sense of closure, not a complete record.
+**Keep it short.** Two prompts done honestly beats a full group done quickly. The goal is a sense of closure, not a complete record. Some people go even smaller with a [one question a day journal](/blog/one-question-a-day-journal).
 
 **Put the journal somewhere visible.** On the nightstand, next to your charger. Out of sight is out of habit.
 
