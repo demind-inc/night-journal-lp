@@ -106,6 +106,8 @@ Look for repeats rather than meanings:
 
 Your bedtime notes make this much easier. If Tuesday night's journal says "dreading tomorrow's review" and Wednesday's dream is the train that never left, you don't need a dream dictionary. You can see the thread yourself.
 
+Those repeats have another use too: they're the "dream signs" people use when learning [how to lucid dream](/blog/how-to-lucid-dream).
+
 ## Dream journaling and nightmares
 
 A dream journal can feel different when your dreams are frightening. Some people find writing a bad dream down takes a bit of its charge away. Others find it keeps the dream close. Both are normal, and you're allowed to skip a night.

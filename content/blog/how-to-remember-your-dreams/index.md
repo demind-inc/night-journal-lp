@@ -32,7 +32,7 @@ People really do vary. In a [2014 brain imaging study](https://pubmed.ncbi.nlm.n
 
 ## 1. Tell yourself you'll remember
 
-It sounds too simple, but the Sleep Foundation's list of tips includes reminding yourself that "dream recall is a priority," even repeating it as a "mantra before going to sleep." Something like: "Tonight I'll remember my dreams." The idea is to make the dream the first thing your mind goes looking for when you wake, instead of your to-do list.
+It sounds too simple, but the Sleep Foundation's list of tips includes reminding yourself that "dream recall is a priority," even repeating it as a "mantra before going to sleep." Something like: "Tonight I'll remember my dreams." The idea is to make the dream the first thing your mind goes looking for when you wake, instead of your to-do list. (A similar intention, aimed at noticing you're dreaming, is the core of the MILD method in our guide on [how to lucid dream](/blog/how-to-lucid-dream).)
 
 ## 2. Keep something to record with by the bed
 
