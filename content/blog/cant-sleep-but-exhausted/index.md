@@ -44,6 +44,8 @@ Trying hard to sleep also backfires. Sleep is one of the few things that gets ha
 
 Staying in bed for hours hoping sleep will eventually come trains your nervous system to treat bed as a place where you lie awake. Over time this makes the problem worse rather than better.
 
+And if the exhaustion comes partly from staying up late on purpose, just to get some time to yourself, that has a name: [bedtime procrastination](/blog/bedtime-procrastination).
+
 ## 7 things to try tonight
 
 ### 1. Turn the clock away (or out of sight)

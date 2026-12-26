@@ -80,7 +80,7 @@ Once the light is off, a few rounds of slow breathing, with the out-breath longe
 
 ## What to leave out
 
-Some evening habits work against the routine:
+Some evening habits work against the routine (and if the real problem is that you keep putting bed off, see our guide to [bedtime procrastination](/blog/bedtime-procrastination)):
 
 | Habit | Why it gets in the way | Try instead |
 |---|---|---|
