@@ -94,7 +94,7 @@ Occasional overthinking is part of life. But when it is:
 
 - happening daily and significantly disrupting sleep or work
 - connected to persistent anxiety that doesn't lift
-- driving compulsive checking, reassurance-seeking, or avoidance
+- driving compulsive checking, reassurance-seeking, or avoidance (if it's mostly about a partner, see [relationship anxiety](/blog/relationship-anxiety))
 - accompanied by low mood that has lasted for weeks
 
 ...those are signs worth discussing with a doctor or therapist. Overthinking is associated with generalized anxiety disorder, OCD, and depression, all of which respond well to treatment. Cognitive behavioral therapy has the strongest evidence base for rumination and worry. The [SAMHSA helpline (1-800-662-4357)](https://www.samhsa.gov/find-help/national-helpline) and [NAMI](https://www.nami.org/help) can help you find support.

@@ -32,7 +32,7 @@ The phrase covers a range of experiences. Many of them are very ordinary:
 - Feeling numb after a hard stretch
 - Going through the motions without really being present
 - Not being able to access how you actually feel about something important
-- Feeling distant from people you genuinely care about
+- Feeling distant from people you genuinely care about (if the distance is with a partner and it comes with worry, our guide to [relationship anxiety](/blog/relationship-anxiety) may fit better)
 
 These are normal responses to stress, grief, exhaustion, or a major life change. A new job, a loss, a season of overextension: the nervous system disconnects as a protective move. When there's too much to feel, it turns the volume down.
 
