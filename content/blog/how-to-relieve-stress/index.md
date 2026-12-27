@@ -52,7 +52,7 @@ For more quick techniques for when you're really spun up, see [how to calm down]
 
 **Talk to someone.** The CDC also recommends talking "with people you trust about your concerns and how you are feeling." Not to solve it, necessarily. Saying it out loud to a friend often shrinks it.
 
-**Write it out.** Both the CDC and NIMH list keeping a journal as a way to cope with stress. Dump everything on your mind onto a page without sorting it, then circle the one or two things you can actually act on. Our [brain dump](/blog/brain-dump) guide walks through it.
+**Write it out.** Both the CDC and NIMH list keeping a journal as a way to cope with stress. Dump everything on your mind onto a page without sorting it, then circle the one or two things you can actually act on. Our [brain dump](/blog/brain-dump) guide walks through it. For other ways to use a journal for stress, see [journaling for stress](/blog/journaling-for-stress).
 
 ## If you have an evening
 

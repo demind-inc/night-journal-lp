@@ -40,6 +40,7 @@ How it differs from its neighbours:
 | [Brain dump](/blog/brain-dump) | Every task and worry, as a list | A crowded, busy head |
 | [Stream of consciousness journaling](/blog/stream-of-consciousness-journaling) | Whatever comes, unfiltered | Not knowing what you feel yet |
 | [Mood journal](/blog/mood-journal) | A quick rating and a note | Spotting patterns over weeks |
+| [Journaling for stress](/blog/journaling-for-stress) | A stress rating, the trigger, tomorrow's next step | Everyday pressure and busy weeks |
 
 ## Does writing out your feelings actually help?
 
