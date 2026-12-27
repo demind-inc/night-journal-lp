@@ -102,7 +102,7 @@ For persistent Sunday insomnia that spills into chronic sleep trouble on other n
 
 ## When to talk to someone
 
-Struggling to sleep on Sunday nights occasionally is normal, especially during stressful periods. But if you're experiencing insomnia most nights regardless of the day of the week, if it's been going on for three months or more, or if the daytime exhaustion is affecting your functioning, those are signs worth taking to a doctor or mental health professional.
+Struggling to sleep on Sunday nights occasionally is normal, especially during stressful periods. (If bad nights are spreading to the rest of the week, our guide to [what triggers insomnia](/blog/what-triggers-insomnia) can help you find the pattern.) But if you're experiencing insomnia most nights regardless of the day of the week, if it's been going on for three months or more, or if the daytime exhaustion is affecting your functioning, those are signs worth taking to a doctor or mental health professional.
 
 [Cognitive behavioral therapy for insomnia (CBT-I)](https://www.sleepfoundation.org/insomnia/treatment/cognitive-behavioral-therapy-insomnia) is the recommended first-line treatment for chronic insomnia. It's more effective than sleep medication over the long term and it directly addresses the thought patterns and behaviors that sustain insomnia. If anxiety is significant and affecting more than just sleep, a therapist who works with anxiety can also help.
 

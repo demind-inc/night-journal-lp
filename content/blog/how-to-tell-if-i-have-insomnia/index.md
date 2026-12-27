@@ -74,7 +74,7 @@ Getting the distinction right matters, because a few other conditions look simil
 
 **A circadian rhythm problem** (common in shift workers or frequent travellers) means your internal clock is misaligned, not that sleep itself is broken. Adjusting the schedule often fixes the sleep.
 
-**Normal short-term adjustment.** A few weeks of poor sleep after a major life change is an expected human response. It becomes insomnia when the pattern outlasts the trigger.
+**Normal short-term adjustment.** A few weeks of poor sleep after a major life change is an expected human response. It becomes insomnia when the pattern outlasts the trigger. (More on why that happens in [what triggers insomnia](/blog/what-triggers-insomnia).)
 
 ## What helps once you recognize it
 
