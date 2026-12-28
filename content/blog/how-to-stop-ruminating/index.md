@@ -86,7 +86,7 @@ At bedtime, a simple version: each time the loop starts, name it in three words 
 
 Rumination often circles something you could actually do something about: an apology you could make, an email you could send, a question you could ask. The loop continues partly because nothing has changed.
 
-So make one small move, the smallest one that counts. Draft the text (you can send it tomorrow). Put "ask Mark if that came across badly" on tomorrow's list. Once there's a plan, your mind has less reason to keep reopening the file.
+So make one small move, the smallest one that counts. Draft the text (you can send it tomorrow). Put "ask Mark if that came across badly" on tomorrow's list. Once there's a plan, your mind has less reason to keep reopening the file. (For sorting what's worth acting on and what isn't, see [how to let go of things that bother you](/blog/how-to-let-go-of-things-that-bother-you).)
 
 And if there's genuinely nothing to do (it's in the past, it's out of your hands), write that down too: "Nothing to do. It happened. It's over." That's an ending, and endings help.
 

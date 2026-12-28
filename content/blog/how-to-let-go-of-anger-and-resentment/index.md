@@ -75,7 +75,7 @@ In the research sense, forgiveness is the private decision to stop carrying the 
 
 A 2019 study by Toussaint and colleagues, published in *Psychology & Health*, followed 1,423 nationally representative US adults and found that [forgiveness of others and self-forgiveness were both associated with better sleep](https://pmc.ncbi.nlm.nih.gov/articles/PMC6992518/), with sleep in turn associated with better overall health. The researchers note that forgiveness "may attenuate emotions such as anger, regret, and rumination" and offer "a restful mental state that supports sound sleep."
 
-You do not need to rush this. Small, private steps in the direction of setting it down still count.
+You do not need to rush this. Small, private steps in the direction of setting it down still count. If it's more of a small, everyday sting than a deep resentment, see [how to let go of things that bother you](/blog/how-to-let-go-of-things-that-bother-you).
 
 ## When the person is still in your life
 

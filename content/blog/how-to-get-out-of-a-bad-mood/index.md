@@ -61,7 +61,7 @@ Not to vent until midnight, but to be briefly heard. A short honest exchange, ev
 
 ### 7. Separate what you control from what you don't
 
-This isn't positive thinking. It's triage. Take the thing that's bothering you and sort it into two buckets: what you can actually do about it, and what you can't. For the first bucket, decide on one small step and write it down so you don't have to keep holding it in your head. For the second bucket, acknowledge it and put it down for tonight. Not every situation gets resolved by midnight.
+This isn't positive thinking. It's triage. Take the thing that's bothering you and sort it into two buckets: what you can actually do about it, and what you can't. For the first bucket, decide on one small step and write it down so you don't have to keep holding it in your head. For the second bucket, acknowledge it and put it down for tonight. Not every situation gets resolved by midnight. (There's a fuller version of this sorting in our guide on [how to let go of things that bother you](/blog/how-to-let-go-of-things-that-bother-you).)
 
 ### 8. Give the night permission to be bad
 
