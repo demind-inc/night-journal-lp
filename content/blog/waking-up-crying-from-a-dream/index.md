@@ -30,7 +30,7 @@ The emotions in those dreams are not fictional. They are processed with the same
 
 ## Why it's happening now
 
-Emotional dreams tend to cluster around specific life circumstances.
+Emotional dreams tend to cluster around specific life circumstances. (If your dreams are more frightening than sad, see [what causes bad dreams](/blog/what-causes-bad-dreams).)
 
 **Grief and loss.** Dreams about people or things you have lost are common during bereavement. The dream may feel comforting in the moment, and waking up to the reality of the loss can produce an immediate wave of sadness.
 

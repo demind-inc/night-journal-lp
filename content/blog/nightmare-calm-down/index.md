@@ -74,6 +74,8 @@ Occasional nightmares usually reflect something going on in your life. Common tr
 - **Certain medications**, including some antidepressants, beta-blockers, and medications for Parkinson's disease
 - **Traumatic experiences**, where nightmares are often part of how the brain processes what happened
 
+For a closer look at each of these, and how to find your own pattern, see [what causes bad dreams](/blog/what-causes-bad-dreams).
+
 If your nightmares started around the same time as a new medication, mention it to whoever prescribed it. There may be an alternative.
 
 If they began after something difficult happened and they keep returning, that's a signal worth taking seriously. See "When to talk to someone" below.

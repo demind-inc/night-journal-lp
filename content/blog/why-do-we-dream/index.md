@@ -86,7 +86,7 @@ Here's how the main ideas compare:
 
 This is where opinions split most. The Sleep Foundation describes how to interpret dreams, and whether they mean anything at all, as "matters of considerable controversy." Some psychologists think they offer insight into your inner life. Others find dream content too inconsistent to read reliably.
 
-What nearly every expert agrees on: dreams often borrow from your waking life, even if the details get scrambled. NINDS notes that events from the day often find their way into your sleep, and that people under stress or anxiety are more likely to have frightening dreams.
+What nearly every expert agrees on: dreams often borrow from your waking life, even if the details get scrambled. NINDS notes that events from the day often find their way into your sleep, and that people under stress or anxiety are more likely to have frightening dreams. (For the full list of common triggers, see [what causes bad dreams](/blog/what-causes-bad-dreams).)
 
 So rather than looking up what a falling dream "means," it's usually more useful to ask what you felt in it, and where else you've felt that lately.
 
