@@ -142,7 +142,7 @@ It happens to everyone. A few things help.
 
 ### What should I write in my journal every day?
 
-A simple daily default works best: what happened, how you felt, and what's still on your mind. It takes two minutes and still leaves room to write more on nights you want to. Over weeks, those three lines also show you patterns in your mood.
+A simple daily default works best: what happened, how you felt, and what's still on your mind. If you'd rather have a question waiting, try these [daily journal prompts sorted by night of the week](/blog/daily-journal-prompts). It takes two minutes and still leaves room to write more on nights you want to. Over weeks, those three lines also show you patterns in your mood.
 
 ### What to write in a journal when you're bored or have nothing to say?
 

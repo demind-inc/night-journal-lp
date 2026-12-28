@@ -124,7 +124,7 @@ If you want more, our list of [bedtime journal prompts](/blog/bedtime-journal-pr
 
 **Attach it to something you already do.** Brushing your teeth, plugging in your phone, turning off the lamp. Do the question right after, every night.
 
-**Keep the bar at one sentence.** Some nights you'll write a paragraph. Most nights, one line. Both count.
+**Keep the bar at one sentence.** Some nights you'll write a paragraph. Most nights, one line. Both count. (If you'd like a little more variety, these [daily journal prompts](/blog/daily-journal-prompts) give each night of the week its own theme.)
 
 **Skip without guilt.** If you miss a night, leave the space blank or answer two the next day. A gap isn't failure. It's part of the record.
 

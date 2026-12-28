@@ -90,7 +90,7 @@ Some nights are hard without a clear reason. These prompts are for those.
 
 ## How to make this a habit
 
-The hard part is not the writing. It is starting when you are already tired.
+The hard part is not the writing. It is starting when you are already tired. (If choosing a prompt is part of the problem, these [daily journal prompts](/blog/daily-journal-prompts) give each night of the week one theme.)
 
 **Set a time, not a mood.** "I'll journal when I feel like it" rarely works at the end of a long day. Pick a specific time, like 10:15 or 10:30, and keep it like an appointment.
 
