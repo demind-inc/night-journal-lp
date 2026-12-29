@@ -46,7 +46,7 @@ A printed book is the best option for bedtime reading. An e-ink reader (like a K
 
 Reading from your phone at full brightness in a dark room is the least sleep-friendly option. Not because a chapter or two will ruin your night, but because the light-dark contrast is doing exactly the opposite of what your body needs in the last hour before sleep.
 
-If a screen is what you have, a few adjustments help: switch to night mode or warm-color display settings, bring brightness as low as still readable, and keep the room lights on so the screen is not the only light source.
+If a screen is what you have, a few adjustments help: switch to night mode or warm-color display settings, bring brightness as low as still readable, and keep the room lights on so the screen is not the only light source. The same goes for the TV: if you tend to doze off in front of it, here is [whether it's bad to fall asleep with the TV on](/blog/is-it-bad-to-fall-asleep-with-the-tv-on).
 
 Audiobooks sit in a middle category. The blue-light problem disappears, but some people find narration too stimulating to slow down easily; others fall asleep faster to a familiar voice. Worth experimenting with.
 

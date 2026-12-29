@@ -38,7 +38,7 @@ You don't need all of these. Pick three or four that suit you and keep them in t
 
 ### Put screens away first
 
-The NHS suggests not using phones, tablets or computers for an hour before bed, because the blue light from screens can make it harder to fall asleep. There's good lab evidence behind this. In a [2015 Harvard study](https://pubmed.ncbi.nlm.nih.gov/25535358/), people who read on a light-emitting e-reader before bed took longer to fall asleep, felt less sleepy in the evening, released less melatonin and were less alert the next morning than when they read a printed book.
+The NHS suggests not using phones, tablets or computers for an hour before bed, because the blue light from screens can make it harder to fall asleep. There's good lab evidence behind this. In a [2015 Harvard study](https://pubmed.ncbi.nlm.nih.gov/25535358/), people who read on a light-emitting e-reader before bed took longer to fall asleep, felt less sleepy in the evening, released less melatonin and were less alert the next morning than when they read a printed book. If the TV is how you usually drift off, this guide on [falling asleep with the TV on](/blog/is-it-bad-to-fall-asleep-with-the-tv-on) has a gentle way to wean off it.
 
 The simplest fix is physical: charge your phone outside the bedroom, or at least across the room, and make "phone on the charger" the first step of your routine.
 
