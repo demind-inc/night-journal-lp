@@ -105,7 +105,7 @@ When you do talk to your partner, try saying what you feel and what you need, on
 - "When I don't hear from you for a while, my brain goes to bad places. It would help if you sent a quick 'busy, talk later.'"
 - "I noticed I've been asking a lot whether we're okay. I'm working on that. I just wanted you to know it's my anxiety, not doubt about you."
 
-Pick a calm time, not 1am. A tired, anxious conversation at midnight rarely goes the way either of you wants. Our guide on [feeling disconnected](/blog/feeling-disconnected) has more on reaching back toward someone when there's distance.
+Pick a calm time, not 1am. A tired, anxious conversation at midnight rarely goes the way either of you wants. Our guide on [feeling disconnected](/blog/feeling-disconnected) has more on reaching back toward someone when there's distance. If you'd like a gentler, regular way to share what's on your mind, a weekly [couples journal](/blog/couples-journal) gives you both ten minutes to write and listen.
 
 ## Calming your body when the worry spikes
 

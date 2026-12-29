@@ -126,6 +126,8 @@ If you want more, our list of [bedtime journal prompts](/blog/bedtime-journal-pr
 
 **Keep the bar at one sentence.** Some nights you'll write a paragraph. Most nights, one line. Both count. (If you'd like a little more variety, these [daily journal prompts](/blog/daily-journal-prompts) give each night of the week its own theme.)
 
+**Try it with someone.** Two people can answer the same question and read each other's line before bed. Our [couples journal](/blog/couples-journal) guide has prompts and a simple routine for that.
+
 **Skip without guilt.** If you miss a night, leave the space blank or answer two the next day. A gap isn't failure. It's part of the record.
 
 **Reread once a month.** Pick the last night of the month and read all of it back. That's where the rediscovery Zhang's study describes comes in, and it's often what keeps people going.
