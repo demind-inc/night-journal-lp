@@ -84,7 +84,7 @@ For questions to start from, try our [journaling prompts for anxiety](/blog/jour
 
 This is the hardest one, and one of the most important. The [NHS advice on generalised anxiety](https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/self-help/) is clear: "do not avoid situations that make you anxious." Instead, it suggests slowly building up the time you spend in worrying situations, to gradually reduce anxiety.
 
-Avoiding something brings quick relief, and many people find that relief makes it more tempting to avoid it again next time. Small, gradual steps break that pattern. If phone calls fill you with dread, start with a two-minute call to someone you like. Then a short call to book something. You don't jump in at the deep end. You wade.
+Avoiding something brings quick relief, and many people find that relief makes it more tempting to avoid it again next time. Small, gradual steps break that pattern (it's a version of what DBT calls opposite action, one of several [emotional regulation skills](/blog/emotional-regulation-skills) worth practicing). If phone calls fill you with dread, start with a two-minute call to someone you like. Then a short call to book something. You don't jump in at the deep end. You wade.
 
 ### 9. Protect your sleep
 

@@ -36,7 +36,7 @@ Both are useful. For a bedtime check-in, the Willcox wheel's plain-language stru
 
 Getting specific changes that. Affect labeling, the act of naming your emotional state in precise language, has been found to reduce activity in the amygdala, the part of the brain most associated with the stress and fear response. A 2026 study in the Proceedings of the National Academy of Sciences found that simply labeling an emotion ("I'm sad") reduced amygdala activity in participants using their native language. ([Davydova et al., PNAS 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13552847/))
 
-The emotions wheel helps with this by giving you the vocabulary. Instead of sitting with a fuzzy sense of discomfort, you scan the wheel and land on "overwhelmed" or "resentful" or "apprehensive." Once you have the word, there's less for the brain to keep turning over.
+The emotions wheel helps with this by giving you the vocabulary. Instead of sitting with a fuzzy sense of discomfort, you scan the wheel and land on "overwhelmed" or "resentful" or "apprehensive." Once you have the word, there's less for the brain to keep turning over. Naming is the first of several [emotional regulation skills](/blog/emotional-regulation-skills) you can practice at night.
 
 This is also why a bedtime check-in with the wheel pairs well with journaling. You go from "I feel off" to "I feel overwhelmed, specifically about the conversation I need to have tomorrow," and now you have something concrete to write about. Concrete is what the mind can actually set down.
 
