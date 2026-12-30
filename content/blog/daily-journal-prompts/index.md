@@ -152,7 +152,7 @@ A daily prompt only helps if you show up. Three things make that easier.
 
 **A missed day doesn't reset anything.** The same researchers found that missing the occasional day "did not seriously impair the habit formation process." Skip a night, then pick up with the next night's theme. Don't try to make up for the day you missed.
 
-If you're starting from zero, the [7-night beginner plan](/blog/how-to-start-journaling-for-beginners) walks you through the first week one step at a time.
+If you're starting from zero, the [7-night beginner plan](/blog/how-to-start-journaling-for-beginners) walks you through the first week one step at a time. Starting in the new year? The [January journal prompts](/blog/january-journal-prompts) give each week of the month its own theme.
 
 ## What daily journaling can (and can't) do
 

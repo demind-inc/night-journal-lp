@@ -100,7 +100,7 @@ The hard part is not the writing. It is starting when you are already tired. (If
 
 **Use voice if writing feels like work.** Speaking your answer out loud works just as well for processing the thought. meow note was designed around this: it lets you record your entry by voice or type it, play quiet sleep ambience in the background, and build a mood pattern over time, all as part of a wind-down rather than a task to check off.
 
-**Drop the streak guilt.** Missed three nights? Come back on the fourth. Consistency over weeks matters more than perfection over days.
+**Drop the streak guilt.** Missed three nights? Come back on the fourth. Consistency over weeks matters more than perfection over days. If you like a fresh start, these [January journal prompts](/blog/january-journal-prompts) spread one theme across each week of the month.
 
 ## Frequently asked questions
 
