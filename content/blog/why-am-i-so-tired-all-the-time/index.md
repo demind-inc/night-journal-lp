@@ -24,7 +24,7 @@ This guide walks through the most common reasons, how to tell which ones might b
 
 These two get lumped together, but they feel different. Sleepiness is the drooping-eyelids, could-nap-anywhere feeling. Fatigue is broader: a heavy, drained, running-on-empty feeling that doesn't always lift after rest. The Cleveland Clinic describes fatigue as feeling like you have [an overwhelming urge to sleep, "but you may not feel refreshed after you rest or sleep"](https://my.clevelandclinic.org/health/symptoms/21206-fatigue).
 
-It helps to notice which one you have, because it points in different directions. Dozing off in meetings suggests something about your sleep itself. Feeling flat and heavy even after a long weekend lie-in might point more toward stress, mood or something medical.
+It helps to notice which one you have, because it points in different directions. Dozing off in meetings suggests something about your sleep itself. Feeling flat and heavy even after a long weekend lie-in might point more toward stress, mood or something medical. (And if it's mostly the first half hour after waking that feels like wading through fog, that's [sleep inertia](/blog/sleep-inertia), which has its own fixes.)
 
 And if the tiredness feels emotional more than physical (no patience, no opinions, nothing left to give), our guide to feeling [emotionally drained](/blog/emotionally-drained) is probably the better place to start.
 

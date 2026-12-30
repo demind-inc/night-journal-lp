@@ -105,7 +105,7 @@ Keeping a shortened version going on hard nights is how a routine survives real 
 - **Start small.** Begin with two steps. Add a third once they feel automatic.
 - **Make the room easy.** The NHS suggests a room that's quiet, dark and cool, so the routine ends somewhere that makes sleep easy.
 
-If your routine is in place and you still lie awake for ages, read our guide on [what to do when you've been lying in bed for hours](/blog/laying-in-bed-for-hours-cant-sleep). And for more on bedtime writing, see our [bedtime journal guide](/blog/bedtime-journal).
+If your routine is in place and you still lie awake for ages, read our guide on [what to do when you've been lying in bed for hours](/blog/laying-in-bed-for-hours-cant-sleep). And for more on bedtime writing, see our [bedtime journal guide](/blog/bedtime-journal). If mornings are the hard part, a steady routine also helps with [sleep inertia](/blog/sleep-inertia), that groggy fog right after the alarm.
 
 Keep reading: [how to fall asleep fast](/blog/how-to-fall-asleep-fast) for techniques once you're in bed, and [how to stop overthinking at night](/blog/how-to-stop-overthinking-at-night) if your mind is the main thing keeping you up.
 
