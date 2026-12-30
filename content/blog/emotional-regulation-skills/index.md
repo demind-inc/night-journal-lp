@@ -33,7 +33,7 @@ It helps to think of the skills in four groups:
 | Thoughts | Changes the story that keeps the feeling going | Reframing, stepping out of rumination |
 | Action | Handles what is real and fixable | Writing it down, opposite action, reaching out, sleep |
 
-You don't need all eight. Most people end up with two or three they trust.
+You don't need all eight. Most people end up with two or three they trust. (Regulation is one part of a bigger skill set; if you want the whole picture, here's [how to improve emotional intelligence](/blog/how-to-improve-emotional-intelligence) with a few daily practices.)
 
 ## Why regulation gets harder at night
 

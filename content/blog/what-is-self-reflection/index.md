@@ -43,7 +43,7 @@ When self-reflection is working, a few things tend to follow.
 
 **Decisions become cleaner.** A brief pause to ask "what am I actually afraid of here?" or "what would I regret?" typically produces better decisions than acting on the first feeling. This is especially true at night, when tiredness amplifies reactivity.
 
-**Emotional clarity replaces fog.** A lot of what feels like generalized unease is several distinct things at once: a specific worry, tiredness, leftover frustration from a different situation. Naming them separately reduces the weight of each.
+**Emotional clarity replaces fog.** A lot of what feels like generalized unease is several distinct things at once: a specific worry, tiredness, leftover frustration from a different situation. Naming them separately reduces the weight of each. It's also the base of self-awareness, the first step in learning [how to improve emotional intelligence](/blog/how-to-improve-emotional-intelligence).
 
 **Behavior starts aligning with values.** Values drift quietly and habits calcify without inspection. Regular reflection keeps you connected to what you are actually choosing versus what you are just defaulting to. A [self-discovery journal](/blog/self-discovery-journal) is one simple way to do that, with prompts grouped around values, energy and the patterns you repeat.
 
