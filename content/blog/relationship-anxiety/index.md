@@ -69,7 +69,7 @@ This is the question underneath everything else, and it deserves an honest answe
 | You've felt this way in most relationships | This is new, and started after something specific |
 | Your partner's actions are mostly steady and kind | You feel afraid of your partner, or controlled |
 
-If you recognize yourself mostly in the left column, the work is mostly with your own anxious mind. If it's the right column, the anxiety may be doing its job, and the answer is a real conversation, outside help, or a decision, not a calmer bedtime routine. And if you ever feel unsafe with a partner, that's not relationship anxiety. Please reach out to someone you trust or a support line.
+If you recognize yourself mostly in the left column, the work is mostly with your own anxious mind, and if the worry often shows up as jealousy, these steps on [how to stop feeling jealous](/blog/how-to-stop-feeling-jealous) can help. If it's the right column, the anxiety may be doing its job, and the answer is a real conversation, outside help, or a decision, not a calmer bedtime routine. And if you ever feel unsafe with a partner, that's not relationship anxiety. Please reach out to someone you trust or a support line.
 
 ## A 10-minute check-in before bed
 
