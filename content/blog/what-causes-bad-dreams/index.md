@@ -85,7 +85,7 @@ Talk therapy is the main treatment for PTSD, and there's a specific treatment fo
 Sometimes a bad dream comes from the body.
 
 - **Obstructive sleep apnea.** Cleveland Clinic says untreated sleep apnea has been "strongly linked with nightmares," and those dreams sometimes have breathing themes: choking, suffocating, being trapped in a small space. Loud snoring, gasping awake, or heavy daytime sleepiness are worth mentioning to a doctor.
-- **Fever and illness.** MedlinePlus lists illness with a fever as a trigger.
+- **Fever and illness.** MedlinePlus lists illness with a fever as a trigger. (Here's more on [what a fever dream is](/blog/what-is-a-fever-dream) and why they feel so strange.)
 - **Other conditions.** MedlinePlus notes repeated nightmares can also be a sign of more severe anxiety or depression, or of other sleep disorders such as narcolepsy.
 
 ## What about cheese, sugar and late-night snacks?
