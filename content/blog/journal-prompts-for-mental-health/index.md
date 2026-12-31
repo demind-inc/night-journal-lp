@@ -160,7 +160,7 @@ Start with simple check-in questions: "How am I, really, in one word?" and "What
 
 ### Can journaling improve mental health?
 
-Research suggests it can help modestly. A 2022 review of 20 trials found a small to moderate benefit for symptoms of anxiety, depression and PTSD, while noting the studies varied a lot. It works best as one part of looking after yourself, alongside sleep, connection and professional support when needed.
+Research suggests it can help modestly. A 2022 review of 20 trials found a small to moderate benefit for symptoms of anxiety, depression and PTSD, while noting the studies varied a lot. It works best as one part of looking after yourself, alongside [healthy habits for mental health](/blog/healthy-habits-for-mental-health) like sleep and connection, and professional support when needed.
 
 ### How often should I use journal prompts for mental health?
 

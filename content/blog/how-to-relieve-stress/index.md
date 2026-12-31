@@ -88,7 +88,7 @@ Over a few weeks, those check-ins also show you which days are hardest, which is
 
 ## Lowering stress over the long run
 
-Quick fixes help you get through a hard day. Lowering your baseline takes a few habits kept up over weeks. The CDC's list is a good, unglamorous starting point:
+Quick fixes help you get through a hard day. Lowering your baseline takes a few [healthy habits for mental health](/blog/healthy-habits-for-mental-health) kept up over weeks. The CDC's list is a good, unglamorous starting point:
 
 - **Sleep on a schedule.** Same times every day, 7 or more hours.
 - **Move most days.** Build toward 2½ hours a week.
