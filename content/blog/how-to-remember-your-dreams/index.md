@@ -90,7 +90,7 @@ And don't let dream recall become one more thing to be anxious about at night. I
 
 ## When dreams are the problem
 
-Sometimes the trouble is remembering too much: vivid, upsetting dreams that stay with you. The Sleep Foundation notes that "dreaming is normal and healthy, but frequent nightmares can interfere with sleep."
+Sometimes the trouble is remembering too much: [vivid dreams](/blog/vivid-dreams), sometimes upsetting ones, that stay with you. The Sleep Foundation notes that "dreaming is normal and healthy, but frequent nightmares can interfere with sleep."
 
 According to an [American Academy of Sleep Medicine position paper](https://pubmed.ncbi.nlm.nih.gov/29852917/), nightmare disorder affects about 4% of adults, and a treatment called image rehearsal therapy is recommended for it. Talk to a doctor or a mental health professional if:
 
