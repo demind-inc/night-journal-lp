@@ -35,7 +35,7 @@ There is rarely a single cause. The feeling tends to build from a few overlappin
 
 **Unrealistic expectations of yourself.** If your internal standard is "never make mistakes" or "be as good as the best person in the room," you will feel inadequate almost every day. The standard is doing the work, not you.
 
-**A pattern of self-criticism.** Some people learned early that being hard on themselves was the safest way to avoid being criticized by others. It worked then. Now it just runs on autopilot.
+**A pattern of self-criticism.** Some people learned early that being hard on themselves was the safest way to avoid being criticized by others. It worked then. Now it just runs on autopilot, and it can slide from "I did that badly" into "I am bad" (the difference between [shame vs guilt](/blog/shame-vs-guilt)).
 
 **The weight of unfinished things.** An undone to-do list can quietly fuel a sense of falling short, even when your actual output was fine. The gap between where you are and where you planned to be reads, emotionally, as failure.
 

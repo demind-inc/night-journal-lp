@@ -134,7 +134,7 @@ Yes. Night is when the distractions disappear and unprocessed feelings have room
 
 ### What is the difference between guilt and shame?
 
-Guilt says "I did something bad." Shame says "I am bad." That distinction matters enormously for how you address it. Guilt, especially when it points at something real, can motivate repair. Shame tends to make people withdraw, hide, and avoid the very actions that would help. If what you feel at night is closer to "I am fundamentally broken" than "I handled that badly," that leans toward shame, and therapists who work with shame (often using ACT or compassion-focused therapy) can help specifically with that.
+Guilt says "I did something bad." Shame says "I am bad." (Our guide to [shame vs guilt](/blog/shame-vs-guilt) goes deeper on telling them apart.) That distinction matters enormously for how you address it. Guilt, especially when it points at something real, can motivate repair. Shame tends to make people withdraw, hide, and avoid the very actions that would help. If what you feel at night is closer to "I am fundamentally broken" than "I handled that badly," that leans toward shame, and therapists who work with shame (often using ACT or compassion-focused therapy) can help specifically with that.
 
 ### How long should it take to stop feeling guilty about something?
 
