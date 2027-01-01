@@ -40,7 +40,7 @@ In a [2023 Stanford study](https://pubmed.ncbi.nlm.nih.gov/36630953/), people di
 
 ### 2. Ground yourself in the room
 
-Anxiety pulls you into the future. Grounding pulls you back. Name five things you can see, four you can hear, three you can touch. Say them out loud if you can. It sounds almost too simple, and that's the point: it gives your attention something concrete to hold. Our guide to [grounding techniques for anxiety](/blog/grounding-techniques-for-anxiety) has eleven more, including quiet ones for bed.
+Anxiety pulls you into the future. Grounding pulls you back. Name five things you can see, four you can hear, three you can touch. Say them out loud if you can. It sounds almost too simple, and that's the point: it gives your attention something concrete to hold. Our guide to [grounding techniques for anxiety](/blog/grounding-techniques-for-anxiety) has eleven more, including quiet ones for bed. If words feel like too much, doodling a pattern or sketching one object in the room does a similar job (here's more on [drawing for mental health](/blog/drawing-for-mental-health)).
 
 ### 3. Name it plainly
 

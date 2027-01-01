@@ -62,7 +62,7 @@ There's a study behind this too. In a [2018 sleep-lab experiment](https://pubmed
 
 ### Do something slow
 
-Read a paper book. Stretch on the floor. Listen to calm music or a gentle podcast. The NHS lists all of these as ways to relax before bed. The goal isn't to be productive. It's to do something absorbing enough to keep your mind off the day and dull enough to let you get sleepy. Wondering whether reading counts? Our post on [whether reading before bed is good](/blog/is-reading-before-bed-good) has the details.
+Read a paper book. Stretch on the floor. Listen to calm music or a gentle podcast. The NHS lists all of these as ways to relax before bed. The goal isn't to be productive. It's to do something absorbing enough to keep your mind off the day and dull enough to let you get sleepy. Wondering whether reading counts? Our post on [whether reading before bed is good](/blog/is-reading-before-bed-good) has the details. If you'd rather keep your hands busy, a few minutes of [drawing for mental health](/blog/drawing-for-mental-health) works the same way.
 
 ![A white cat curled up asleep on a bed beside an open paperback book under a dim amber reading lamp, a crescent moon in the window](reading-lamp.jpg "A paper book under a low lamp is about as slow as an evening gets.")
 
